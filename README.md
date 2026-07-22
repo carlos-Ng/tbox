@@ -19,6 +19,12 @@
   </tr>
 </table>
 
+## 运行效果
+
+![tbox-vmm 启动 Linux 5.10.47 与 Alpine Linux 3.14](snap.png)
+
+<p align="center"><sub>tbox-vmm 通过串口控制台将深度裁剪的 Linux 5.10.47 启动至 Alpine Linux 3.14 登录终端。</sub></p>
+
 ## 项目简介
 
 tbox-vmm 是我在 2019 年底至 2020 年初开展的虚拟机实验项目。它源于 Google 早期的 Go 虚拟机项目 govm；由于原项目在我的机器上运行效果不理想，我最终重新设计并构建了这个项目。

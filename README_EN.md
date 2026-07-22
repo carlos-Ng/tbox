@@ -19,6 +19,12 @@ English | [简体中文](README.md)
   </tr>
 </table>
 
+## Demo Preview
+
+![tbox-vmm booting Linux 5.10.47 with Alpine Linux 3.14](snap.png)
+
+<p align="center"><sub>tbox-vmm boots a heavily minimized Linux 5.10.47 kernel into an Alpine Linux 3.14 login console over the virtual serial port.</sub></p>
+
 ## Overview
 
 tbox-vmm is a virtual machine experiment that I worked on from late 2019 to early 2020. It originated from Google's early Go virtual machine project, govm. Because that project did not run well on my machine, I eventually redesigned and rebuilt the VMM as this project.
