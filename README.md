@@ -1,23 +1,8 @@
 # tbox-vmm
 
-English | [简体中文](README.md)
+English | [简体中文](README_ZH.md)
 
 > An experimental lightweight x86_64 virtual machine monitor written in Go and built on Linux KVM.
-
-## Sponsor
-
-<table>
-  <tr>
-    <th width="180">🏆 Sponsor 🏆</th>
-    <th>Introduction</th>
-  </tr>
-  <tr>
-    <td align="center">
-      <a href="https://code.cyan-land.com/"><strong>cyan-land | Codex Relay Service</strong></a>
-    </td>
-    <td><strong>cyan-land | Codex Relay Service</strong><br>Thanks to Cyan-land Code for sponsoring this project. Its Codex relay service focuses on stable access, competitive pricing, privacy, security, and ease of use. It supports GPT-5.6/5.5/5.4 models and is suitable for daily development, team collaboration, and long-running project workflows.</td>
-  </tr>
-</table>
 
 ## Demo Preview
 
