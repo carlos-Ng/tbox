@@ -1,6 +1,6 @@
 # tbox-vmm
 
-[English](README_EN.md) | 简体中文
+[English](README.md) | 简体中文
 
 > 一个使用 Go 编写、基于 Linux KVM 的轻量级 x86_64 虚拟机监控器实验项目。
 
