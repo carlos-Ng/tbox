@@ -12,7 +12,7 @@ English | [简体中文](README_ZH.md)
 
 ## Overview
 
-tbox-vmm is a virtual machine experiment that I worked on from late 2019 to early 2020. It originated from Google's early Go virtual machine project, govm. Because that project did not run well on my machine, I eventually redesigned and rebuilt the VMM as this project.
+tbox-vmm is a virtual machine experiment that I worked on from late 2019 to early 2020. It originated from Google's early Go virtual machine project, novm. Because that project did not run well on my machine, I eventually redesigned and rebuilt the VMM as this project.
 
 The original question behind tbox-vmm was simple: could a lightweight VMM similar to Firecracker be written in Go, with only the small set of virtual devices needed to boot Linux, and eventually serve as part of a secure container runtime? To explore that idea, tbox-vmm removes the PCI bus, exposes virtio devices through `virtio-mmio`, and starts vCPUs directly in 64-bit long mode instead of emulating the traditional real-mode boot path.
 
@@ -171,7 +171,7 @@ MMIO addresses and IRQs are appended to the kernel command line as `virtio_mmio.
 
 ## Origins and Licensing
 
-The project was originally inspired by Google's early govm work and reuses some source files that retain their original copyright notices. tboxfs also contains code from the FUSE project. Preserve all copyright and license notices in the source files.
+The project was originally inspired by Google's early novm work and reuses some source files that retain their original copyright notices. tboxfs also contains code from the FUSE project. Preserve all copyright and license notices in the source files.
 
 Original code copyrighted by the tbox-vmm authors and contributors is released under the [Apache License 2.0](LICENSE). Third-party source and binary content carrying separate copyright or license notices is not relicensed by this declaration and remains subject to its original terms. Preserve those notices and satisfy the applicable obligations when using or redistributing the repository.
 
@@ -184,5 +184,5 @@ If you are interested in this experiment, contact me at **polymorphours@gmail.co
 ## Acknowledgements
 
 - Special thanks to key project partners **physicalmtea** and **xrw67**;
-- Google's early govm project for its inspiration and foundational work;
+- Google's early novm project for its inspiration and foundational work;
 - the Linux KVM, virtio, and FUSE communities.
